@@ -1,0 +1,11 @@
+#!/usr/bin/env sh
+. "$(dirname -- "$0")/_/husky.sh"
+
+# Ejecutar linting
+npm run lint
+
+# Ejecutar type checking
+npm run check
+
+# Opcional: ejecutar prettier
+npx prettier --check .
