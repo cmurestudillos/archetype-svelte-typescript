@@ -15,11 +15,10 @@
     "checkJs": true,
     "isolatedModules": true,
     "moduleDetection": "force",
-    "baseUrl": ".",
     "paths": {
-      "@/*": ["src/*"],
-      "$lib/*": ["src/lib/*"],
-      "$components/*": ["src/lib/components/*"]
+      "@/*": ["./src/*"],
+      "$lib/*": ["./src/lib/*"],
+      "$components/*": ["./src/lib/components/*"]
     }
   },
   "include": ["src/**/*.ts", "src/**/*.js", "src/**/*.svelte"]
