@@ -12,8 +12,9 @@ dist
 dist-ssr
 *.local
 package-lock.json
-pnpm-lock.yaml
 yarn.lock
+bun.lockb
+bun.lock
 
 # Editor directories and files
 .vscode/*

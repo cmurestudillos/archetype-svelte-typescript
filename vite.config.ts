@@ -25,13 +25,6 @@ export default defineConfig({
   build: {
     target: 'esnext',
     sourcemap: true,
-    rollupOptions: {
-      output: {
-        manualChunks: {
-          vendor: ['svelte'],
-        },
-      },
-    },
   },
 
   // Optimización de dependencias
